@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Syria Tap</title>
+<meta name="claude:search" content="Bilingual Arabic and English marketing website for Syria Tap, point-of-sale software that lets shops in Syria accept contactless tap-to-pay cards and phones on a phone, with QR as a backup, with an item menu, cashier mode and daily reports. Green and sand colours, a phone mock-up of the merchant app, and sections for merchants and for banks and payment partners. A landing page or company site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#F4EDE0,#0B1A15);--card:light-dark(#FFFDF8,#13261F);--ink:light-dark(#10201A,#F4EDE0);--mute:light-dark(#4A5A53,#B9C4BE);
+--green:#0F4D3A;--jade:#1E7A5A;--jt:light-dark(#1E7A5A,#6FD3A9);--gold:#D4AF5A;--line:light-dark(#CFC6B5,#2F453C);--deep:light-dark(#0F4D3A,#082a20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+:lang(ar) body,html[lang=ar] body{font-family:"IBM Plex Sans Arabic",Inter,system-ui,sans-serif}
+html[lang=en] [lang=ar]:not(html),html[lang=ar] [lang=en]:not(html){display:none!important}
+h1,h2,h3,.brand,.amt{font-family:"Readex Pro",system-ui,sans-serif;font-weight:600;line-height:1.1;margin:0}
+h1{font-size:clamp(34px,5.2vw,54px);letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:19px;margin-bottom:6px}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:6px}
+
+/* header */
+header{position:sticky;top:0;z-index:5;background:var(--green);color:#fff}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:21px;text-decoration:none}
+nav{display:flex;gap:4px;margin-inline-start:auto;flex-wrap:wrap}
+nav a{text-decoration:none;padding:10px 12px;border-radius:10px;font-size:15px;opacity:.92}
+nav a:hover{background:#ffffff1a}
+#lang{font:600 15px "Readex Pro",sans-serif;background:#fff;color:var(--green);border:0;border-radius:10px;min-height:44px;padding:0 16px;cursor:pointer}
+@media(max-width:760px){nav{display:none}#lang{margin-inline-start:auto}}
+
+/* hero */
+.hero{background:var(--green);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23D4AF5A' stroke-opacity='.13' stroke-width='1.2'%3E%3Cpath d='M60 18l12 30 30 12-30 12-12 30-12-30-30-12 30-12z'/%3E%3Crect x='38' y='38' width='44' height='44' transform='rotate(45 60 60)'/%3E%3C/g%3E%3C/svg%3E");}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-block:64px 72px}
+.hero p.lead{font-size:clamp(17px,1.6vw,19px);color:#E6EFEA;max-width:34em;margin-top:20px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;font:600 16px "Readex Pro",sans-serif;text-decoration:none}
+.btn.p{background:var(--gold);color:#10201A}
+.btn.s{border:1.5px solid #ffffff80;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:30px;font-size:14px;color:#D6E4DD}
+.chips>span::before{content:"✓";color:var(--gold);margin-inline-end:6px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:44px 56px}}
+
+/* phone */
+.phone{width:min(320px,100%);margin:0 auto;background:#0a1f18;border-radius:38px;padding:12px;box-shadow:0 30px 60px #0006,0 0 0 1px #ffffff22}
+.scr{background:#F4EDE0;color:#10201A;border-radius:28px;overflow:hidden;font-size:14px}
+.scr .top{background:#0F4D3A;color:#fff;display:flex;align-items:center;gap:8px;padding:14px 16px}
+.scr .top b{font-family:"Readex Pro";font-weight:600}
+.scr .top small{margin-inline-start:auto;background:#ffffff22;padding:2px 8px;border-radius:20px;font-size:12px}
+.items{padding:12px 14px 4px}
+.it{display:flex;justify-content:space-between;align-items:center;background:#FFFDF8;border-radius:10px;padding:9px 12px;margin-bottom:6px}
+.it em{font-style:normal;color:#4A5A53;font-size:12px;margin-inline-start:6px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;padding:6px 16px}
+.amt{font-size:28px}
+.tap{margin:6px 16px 10px;background:#FFFDF8;border-radius:14px;padding:16px;display:flex;gap:14px;align-items:center}
+.tap svg{width:96px;flex:none}
+.tap p{margin:0;font-size:13px;color:#4A5A53}.tap b{display:block;color:#10201A;font-size:15px;margin-bottom:2px}
+.paid{margin:0 16px 16px;background:#1E7A5A;color:#fff;border-radius:10px;padding:10px 12px;font-weight:600;display:flex;gap:8px;align-items:center}
+.sample{font-size:13px;color:#C7D8D0;text-align:center;margin-top:12px}
+
+/* sections */
+section{padding-block:clamp(56px,8vw,96px)}
+.kick{color:var(--jt);font-weight:600;margin-bottom:10px;font-size:15px}
+.intro{max-width:44em;color:var(--mute);font-size:17px;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:36px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card p{color:var(--mute);margin:0}
+.ic{width:44px;height:44px;border-radius:12px;background:var(--jade);display:grid;place-items:center;margin-bottom:14px}
+.ic svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:40px;counter-reset:s}
+.st{padding-inline-end:20px;position:relative}
+.st::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--gold);color:#10201A;font:600 19px "Readex Pro";position:relative;z-index:1;margin-bottom:16px}
+.st::after{content:"";position:absolute;top:21px;inset-inline:44px 0;height:2px;background:var(--line)}
+.st:last-child::after{display:none}
+.st p{color:var(--mute)}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr);gap:22px}.st::after{display:none}}
+
+.band{background:var(--deep);color:#fff}
+.band .intro{color:#D6E4DD}
+.band .kick{color:var(--gold)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:14px;overflow:hidden;margin-top:30px;border:1px solid #ffffff2a}
+.who div{padding:20px}
+.who div:first-child{background:#ffffff12}
+.who div:last-child{background:#D4AF5A;color:#10201A}
+.who h3{font-size:17px}
+.who ul{margin:0;padding-inline-start:18px}
+.who li{margin-bottom:6px}
+@media(max-width:520px){.who{grid-template-columns:minmax(0,1fr)}}
+.models{display:grid;gap:12px}
+.m{background:#ffffff10;border:1px solid #ffffff2a;border-radius:14px;padding:20px 22px}
+.m p{color:#D6E4DD;margin:0}
+
+.road{margin-top:36px;display:grid;gap:10px}
+.r{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.r b{font-family:"Readex Pro";font-weight:600}
+.bar{height:10px;border-radius:6px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--jade)}
+.r small{color:var(--mute);font-size:14px;white-space:nowrap}
+@media(max-width:620px){.r{grid-template-columns:minmax(0,1fr) auto}.bar{grid-column:1/-1;grid-row:2}}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+
+.contact{background:var(--card);border-top:1px solid var(--line)}
+.contact .split{align-items:center}
+.cbox{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:24px}
+.cbox dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px}
+.cbox dt{color:var(--mute)}
+.cbox dd{margin:0;font-weight:500}
+.blank{border-bottom:1.5px dashed var(--gold);color:var(--mute);font-weight:400}
+
+footer{background:var(--green);color:#D6E4DD;font-size:14px;padding-block:28px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="Syria Tap">
+   <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><g fill="#D4AF5A"><path d="M24 4l5 11 11-5-5 11 11 5-11 5 5 11-11-5-5 11-5-11-11 5 5-11-11-5 11-5-5-11 11 5z"/></g><circle cx="24" cy="24" r="6" fill="#0F4D3A"/><g fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M21 21.5a4 4 0 0 1 0 5"/><path d="M24.5 19a7.5 7.5 0 0 1 0 10"/></g></svg>
+   <span lang="en">Syria Tap</span><span lang="ar">سوريا تاب</span>
+  </a>
+  <nav aria-label="Main">
+   <a href="#features"><span lang="en">Features</span><span lang="ar">المزايا</span></a>
+   <a href="#how"><span lang="en">How it works</span><span lang="ar">طريقة العمل</span></a>
+   <a href="#partners"><span lang="en">For banks</span><span lang="ar">للمصارف</span></a>
+   <a href="#contact"><span lang="en">Contact</span><span lang="ar">تواصل معنا</span></a>
+  </nav>
+  <button id="lang" type="button"><span lang="en">العربية</span><span lang="ar">English</span></button>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap">
+  <div>
+   <h1><span lang="en">Tap to pay, on the phone your shop already has.</span><span lang="ar">ادفع بلمسة، على الهاتف الموجود في محلك.</span></h1>
+   <p class="lead"><span lang="en">Syria Tap is merchant payment software. A shop rings up items, and the customer taps a contactless card or phone on the merchant's phone to pay. No card terminal needed, with a QR code as a backup. Every sale lands in a clear daily report, in Arabic or English. Payments are processed by licensed partners; Syria Tap never holds customer money.</span><span lang="ar">سوريا تاب برنامج دفع للتجار. يختار المحل الأصناف، فيلمس الزبون هاتف التاجر ببطاقته اللاتلامسية أو هاتفه ليدفع. لا حاجة لجهاز دفع، ورمز QR متاح كبديل. وتظهر كل عملية بيع في تقرير يومي واضح بالعربية أو الإنكليزية. تتم معالجة المدفوعات عبر شركاء مرخّصين، ولا يحتفظ سوريا تاب بأموال الزبائن أبداً.</span></p>
+   <div class="cta">
+    <a class="btn p" href="#partners"><span lang="en">Partner with us</span><span lang="ar">كن شريكنا</span></a>
+    <a class="btn s" href="#features"><span lang="en">For merchants</span><span lang="ar">للتجار</span></a>
+   </div>
+   <div class="chips">
+    <span><span lang="en">Contactless cards and phones</span><span lang="ar">البطاقات والهواتف اللاتلامسية</span></span>
+    <span><span lang="en">No card terminal to buy</span><span lang="ar">بلا جهاز دفع إضافي</span></span>
+    <span><span lang="en">Arabic first, English too</span><span lang="ar">العربية أولاً والإنكليزية أيضاً</span></span>
+   </div>
+  </div>
+
+  <div>
+   <div class="phone" role="img" aria-label="Syria Tap merchant app waiting for a customer to tap a card or phone">
+    <div class="scr">
+     <div class="top">
+      <svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path fill="#D4AF5A" d="M24 4l5 11 11-5-5 11 11 5-11 5 5 11-11-5-5 11-5-11-11 5 5-11-11-5 11-5-5-11 11 5z"/></svg>
+      <b><span lang="en">Jasmine Café</span><span lang="ar">مقهى الياسمين</span></b>
+      <small><span lang="en">Cashier: Rami</span><span lang="ar">الكاشير: رامي</span></small>
+     </div>
+     <div class="items">
+      <div class="it"><span><span lang="en">Arabic coffee</span><span lang="ar">قهوة عربية</span><em>× 2</em></span><b>SYP 60</b></div>
+      <div class="it"><span><span lang="en">Knafeh</span><span lang="ar">كنافة</span><em>× 1</em></span><b>SYP 85</b></div>
+      <div class="it"><span><span lang="en">Fresh lemonade</span><span lang="ar">ليموناضة</span><em>× 1</em></span><b>SYP 40</b></div>
+     </div>
+     <div class="tot"><span><span lang="en">Total</span><span lang="ar">المجموع</span></span><span class="amt">SYP 185</span></div>
+     <div class="tap">
+      <svg viewBox="0 0 100 70" aria-hidden="true"><g fill="none" stroke="#1E7A5A" stroke-width="4" stroke-linecap="round"><path d="M40 20a20 20 0 0 1 0 30"/><path d="M52 10a34 34 0 0 1 0 50"/><path d="M64 2a46 46 0 0 1 0 66"/></g><rect x="6" y="18" width="26" height="34" rx="4" fill="#0F4D3A"/><rect x="11" y="24" width="9" height="7" rx="1.5" fill="#D4AF5A"/></svg>
+      <p><b><span lang="en">Tap card or phone here</span><span lang="ar">المس البطاقة أو الهاتف هنا</span></b><span lang="en">Or scan the QR code instead.</span><span lang="ar">أو امسح رمز QR بدلاً من ذلك.</span></p>
+     </div>
+     <div class="paid"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span lang="en">Paid. Receipt sent.</span><span lang="ar">تم الدفع. أُرسل الإيصال.</span></div>
+    </div>
+   </div>
+   <p class="sample"><span lang="en">Design preview with sample shop and prices.</span><span lang="ar">معاينة تصميم بمحل وأسعار تجريبية.</span></p>
+  </div>
+ </div>
+</div>
+
+<section id="features">
+ <div class="wrap">
+  <p class="kick"><span lang="en">For merchants</span><span lang="ar">للتجار</span></p>
+  <h2><span lang="en">Everything the counter needs, on one phone.</span><span lang="ar">كل ما يحتاجه المحل، على هاتف واحد.</span></h2>
+  <p class="intro"><span lang="en">Built for cafés, groceries, pharmacies and shops that run on cash today. Less counting, no making change, and the day's takings in one screen.</span><span lang="ar">مصمَّم للمقاهي والبقاليات والصيدليات والمحلات التي تعتمد على النقد اليوم. عدٌّ أقل، بلا فكّة، وإيراد اليوم كله في شاشة واحدة.</span></p>
+  <div class="grid" id="feat"></div>
+ </div>
+</section>
+
+<section id="how" style="padding-top:0">
+ <div class="wrap">
+  <p class="kick"><span lang="en">How it works</span><span lang="ar">طريقة العمل</span></p>
+  <h2><span lang="en">A sale in under ten seconds.</span><span lang="ar">عملية بيع في أقل من عشر ثوانٍ.</span></h2>
+  <div class="steps">
+   <div class="st"><h3><span lang="en">Set up your menu</span><span lang="ar">جهّز قائمتك</span></h3><p><span lang="en">Add your items and prices once, with photos if you like.</span><span lang="ar">أضف أصنافك وأسعارك مرة واحدة، مع الصور إن أردت.</span></p></div>
+   <div class="st"><h3><span lang="en">Ring up the sale</span><span lang="ar">سجّل البيع</span></h3><p><span lang="en">Tap the items, or type an amount. The total is shown in Syrian pounds.</span><span lang="ar">اختر الأصناف أو اكتب المبلغ، ويظهر المجموع بالليرة السورية.</span></p></div>
+   <div class="st"><h3><span lang="en">Customer taps and pays</span><span lang="ar">الزبون يلمس ويدفع</span></h3><p><span lang="en">The customer taps a card or phone, or scans the QR code. Our licensed partner bank processes the payment.</span><span lang="ar">يلمس الزبون ببطاقته أو هاتفه، أو يمسح رمز QR، ويعالج المصرف الشريك المرخّص عملية الدفع.</span></p></div>
+   <div class="st"><h3><span lang="en">Done, and on the report</span><span lang="ar">تمّ، وظهر في التقرير</span></h3><p><span lang="en">Both sides see the confirmation, and the sale joins today's report.</span><span lang="ar">يرى الطرفان التأكيد، وتُضاف العملية إلى تقرير اليوم.</span></p></div>
+  </div>
+ </div>
+</section>
+
+<section id="partners" class="band">
+ <div class="wrap split">
+  <div>
+   <p class="kick"><span lang="en">For banks and payment providers</span><span lang="ar">للمصارف ومزوّدي الدفع</span></p>
+   <h2><span lang="en">We build the software. You hold the licence and the money.</span><span lang="ar">نحن نبني البرنامج، وأنتم تحملون الترخيص والأموال.</span></h2>
+   <p class="intro"><span lang="en">Syria Tap is a technology company, not a payment institution. We bring a modern, Arabic-first merchant app and the work of signing up shops. Our licensed partner settles every payment and keeps full control of compliance.</span><span lang="ar">سوريا تاب شركة تقنية وليست مؤسسة دفع. نقدّم تطبيقاً حديثاً للتجار بالعربية أولاً، ونتولى العمل على ضمّ المحلات. ويتولى شريكنا المرخّص تسوية كل عملية دفع ويحتفظ بالسيطرة الكاملة على الامتثال.</span></p>
+   <div class="who">
+    <div><h3><span lang="en">Syria Tap does</span><span lang="ar">يتولى سوريا تاب</span></h3><ul id="us"></ul></div>
+    <div><h3><span lang="en">The licensed partner does</span><span lang="ar">يتولى الشريك المرخّص</span></h3><ul id="them"></ul></div>
+   </div>
+  </div>
+  <div class="models">
+   <div class="m"><h3><span lang="en">Software partner</span><span lang="ar">شريك برمجي</span></h3><p><span lang="en">Your merchants use Syria Tap as their point of sale, with card acceptance connected to your acquiring service and QR as a backup. It can carry your brand.</span><span lang="ar">يستخدم تجاركم سوريا تاب نقطةَ بيع يقبل البطاقات عبر خدمة القبول لديكم مع رمز QR كبديل، ويمكن أن يحمل علامتكم التجارية.</span></p></div>
+   <div class="m"><h3><span lang="en">Merchant sales agent</span><span lang="ar">وكيل لضمّ التجار</span></h3><p><span lang="en">We find, sign up and train merchants for your acceptance network, then support them day to day.</span><span lang="ar">نعثر على التجار ونسجّلهم وندرّبهم لشبكة القبول لديكم، ثم ندعمهم يوماً بيوم.</span></p></div>
+   <div class="m"><h3><span lang="en">Wallet integration</span><span lang="ar">الربط مع المحافظ</span></h3><p><span lang="en">Shops accept payments from the bank and wallet apps customers already use, through one checkout.</span><span lang="ar">تقبل المحلات الدفع من تطبيقات المصارف والمحافظ التي يستخدمها الزبائن أصلاً، عبر شاشة دفع واحدة.</span></p></div>
+  </div>
+ </div>
+</section>
+
+<section id="status">
+ <div class="wrap">
+  <p class="kick"><span lang="en">Where we are</span><span lang="ar">أين وصلنا</span></p>
+  <h2><span lang="en">Designed in full, now being built.</span><span lang="ar">التصميم مكتمل، والبناء جارٍ.</span></h2>
+  <p class="intro"><span lang="en">We are looking for a launch partner to run a first pilot with merchants in Damascus.</span><span lang="ar">نبحث عن شريك إطلاق لتجربة أولى مع التجار في دمشق.</span></p>
+  <div class="road" id="road"></div>
+  <p class="note"><span lang="en">Pilot timing depends on the partner and on Central Bank of Syria approvals.</span><span lang="ar">يعتمد موعد التجربة على الشريك وعلى موافقات مصرف سورية المركزي.</span></p>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="wrap split">
+  <div>
+   <h2><span lang="en">Let's talk.</span><span lang="ar">لنتحدث.</span></h2>
+   <p class="intro"><span lang="en">Banks, payment providers and merchants in Damascus: we would be glad to show you a demo.</span><span lang="ar">المصارف ومزوّدو الدفع والتجار في دمشق: يسعدنا أن نعرض عليكم نسخة تجريبية.</span></p>
+  </div>
+  <div class="cbox">
+   <dl>
+    <dt><span lang="en">Founder</span><span lang="ar">المؤسس</span></dt><dd>Yasser</dd>
+    <dt><span lang="en">Languages</span><span lang="ar">اللغات</span></dt><dd><span lang="en">Arabic, English</span><span lang="ar">العربية، الإنكليزية</span></dd>
+   </dl>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© 2026 Syria Tap</span>
+  <span><span lang="en">Payment services are provided by licensed partners. Syria Tap does not hold customer funds.</span><span lang="ar">تُقدَّم خدمات الدفع عبر شركاء مرخّصين. لا يحتفظ سوريا تاب بأموال الزبائن.</span></span>
+ </div>
+</footer>
+
+<script>
+{
+const ico={
+ tap:'<path d="M8 8a6 6 0 0 1 0 8M12 5a10 10 0 0 1 0 14M16 2a14 14 0 0 1 0 20"/>',
+ qr:'<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3M21 14v7h-4M14 21v-3"/>',
+ menu:'<path d="M4 6h16M4 12h16M4 18h10"/>',
+ user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',
+ chart:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+ lang:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+ wifi:'<path d="M2 9a15 15 0 0 1 20 0M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r="1"/>'
+};
+const feat=[
+ ['tap','Tap to pay','الدفع باللمس','Accept contactless cards and phones on the merchant\'s own phone. No card terminal to buy or rent.','اقبل البطاقات والهواتف اللاتلامسية على هاتف التاجر نفسه، دون شراء جهاز دفع أو استئجاره.'],
+ ['qr','QR code backup','رمز QR كبديل','When a customer has no card, show a QR code for the exact amount to pay from a bank or wallet app.','إن لم تكن مع الزبون بطاقة، اعرض رمز QR بالمبلغ الدقيق ليدفع من تطبيق مصرفه أو محفظته.'],
+ ['menu','Item menu','قائمة الأصناف','Your products and prices in one tap-to-sell list. No mistakes in the total.','منتجاتك وأسعارك في قائمة للبيع بلمسة، بلا أخطاء في الحساب.'],
+ ['user','Cashier mode','وضع الكاشير','Staff take payments on their own login. They cannot change settings or prices.','يستقبل الموظفون المدفوعات بحساباتهم، دون صلاحية تغيير الإعدادات أو الأسعار.'],
+ ['chart','Daily reports','تقارير يومية','Sales by day, item and cashier. Close the day without counting cash.','المبيعات حسب اليوم والصنف والكاشير. أغلق اليوم دون عدّ النقود.'],
+ ['lang','Arabic and English','العربية والإنكليزية','Full right-to-left Arabic, with English for visitors and staff who prefer it.','عربية كاملة من اليمين إلى اليسار، مع الإنكليزية لمن يفضّلها.']
+];
+const t=(en,ar)=>`<span lang="en">${en}</span><span lang="ar">${ar}</span>`;
+document.getElementById('feat').innerHTML=feat.map(f=>`<div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${ico[f[0]]}</svg></div><h3>${t(f[1],f[2])}</h3><p>${t(f[3],f[4])}</p></div>`).join('');
+
+const us=[['The merchant app and cashier tools','تطبيق التاجر وأدوات الكاشير'],['Finding, signing up and training merchants','العثور على التجار وتسجيلهم وتدريبهم'],['First-line merchant support in Arabic','دعم التجار بالعربية'],['Reports and data for the partner','التقارير والبيانات للشريك']];
+const them=[['Holding and settling all funds','حفظ الأموال وتسويتها'],['Merchant and customer KYC and AML checks','التحقق من هوية التجار والزبائن ومكافحة غسل الأموال'],['Licensing and Central Bank reporting','الترخيص والتقارير للمصرف المركزي'],['Final approval of every merchant','الموافقة النهائية على كل تاجر']];
+document.getElementById('us').innerHTML=us.map(x=>`<li>${t(...x)}</li>`).join('');
+document.getElementById('them').innerHTML=them.map(x=>`<li>${t(...x)}</li>`).join('');
+
+const road=[['Product design','تصميم المنتج',100,'Done','مكتمل'],['Core software','البرنامج الأساسي',25,'In progress','قيد العمل'],['Launch partner','شريك الإطلاق',10,'Reaching out','بدأ التواصل'],['Damascus pilot','تجربة دمشق',0,'Planned, 2027','مخطط، 2027']];
+document.getElementById('road').innerHTML=road.map(r=>`<div class="r"><b>${t(r[0],r[1])}</b><div class="bar"><i style="width:${r[2]}%"></i></div><small>${t(r[3],r[4])}</small></div>`).join('');
+
+const root=document.documentElement;
+const set=l=>{root.lang=l;root.dir=l=='ar'?'rtl':'ltr';document.title=l=='ar'?'سوريا تاب':'Syria Tap';try{localStorage.setItem('st-lang',l)}catch(e){}};
+let saved=null;try{saved=localStorage.getItem('st-lang')}catch(e){}
+if(saved)set(saved);
+document.getElementById('lang').addEventListener('click',()=>set(root.lang=='ar'?'en':'ar'));
+}
+</script>
+</body>
+</html>
